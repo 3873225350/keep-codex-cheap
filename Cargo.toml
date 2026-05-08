@@ -1,0 +1,10 @@
+[package]
+name = "keep-codex-cheap"
+version = "0.1.0"
+edition = "2021"
+description = "Read-only Codex config audit for prompt-cache friendly XAI Router setup"
+license = "MIT"
+
+[dependencies]
+toml = "0.8"
+
